@@ -1,0 +1,78 @@
+{
+  "username": "Marsbansiti",
+  "name": "Mars",
+  "role": "AI & data engineer building automation tools",
+  "location": "Ho Chi Minh City, Vietnam",
+  "timeZone": "Asia/Ho_Chi_Minh",
+  "photo": {
+    "file": "assets/mars.jpg",
+    "crop": { "left": 104, "top": 103, "size": 210 },
+    "outline": "M0 98 L9 81 L15 78 L16 73 L36 67 L32 55 L30 44 Q22 40 22 32 Q21 22 30 18 Q43 6 55 11 Q72 14 72 26 L73 38 Q78 35 78 46 L78 50 L82 50 L91 54 L100 53 L100 100 L0 100 Z"
+  },
+  "about": [
+    { "message": "build my profile from animated SVGs", "date": "2026-12-21" },
+    { "message": "study Vietnamese grammar and vocabulary", "date": "2026-12-18" },
+    { "message": "ship a bilingual job board for Vietnam", "date": "2026-11-26" },
+    { "message": "join GitHub as @Marsbansiti", "date": "2025-01-13" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Airflow", "icon": "apacheairflow" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Ollama", "icon": "ollama" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "LangGraph", "icon": "langgraph" },
+    { "name": "Playwright", "icon": "playwright" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" }
+  ],
+  "projects": [
+    {
+      "name": "vietnamworks-mcp-agent",
+      "url": "https://github.com/Marsbansiti/vietnamworks-mcp-agent",
+      "description": "A local AI agent uses a browser to find jobs on VietnamWorks.",
+      "language": "Python", "tags": ["Ollama", "MCP", "FastAPI"], "art": "bot"
+    },
+    {
+      "name": "linh-viet-chuong-sen",
+      "url": "https://github.com/Marsbansiti/linh-viet-chuong-sen",
+      "description": "Explore Vietnamese folklore in a bilingual 2D platform game.",
+      "language": "JavaScript", "tags": ["Platformer", "Folklore"], "art": "lotus"
+    },
+    {
+      "name": "vietnam-jobs-platform",
+      "url": "https://github.com/Marsbansiti/vietnam-jobs-platform",
+      "description": "Search jobs and compare employers across Vietnam in two languages.",
+      "language": "Python", "tags": ["Airflow", "PostgreSQL"], "art": "case"
+    },
+    {
+      "name": "colorcraft-kids",
+      "url": "https://github.com/Marsbansiti/colorcraft-kids",
+      "description": "Kids can color AI drawings on screen or print them as a book.",
+      "language": "TypeScript", "tags": ["Gemini", "Canvas", "PDF"], "art": "paint"
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/Marsbansiti" },
+    { "label": "Email", "icon": "email", "url": "" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#FBE0CE", "#FFC0AB", "#F9917F", "#EF5C51", "#CB2328", "#8F1019", "#410910"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#360C12", "#6D101B", "#AB1724", "#EC3041", "#FF675F", "#FF9685", "#FFD2B4"]
+    }
+  }
+}
