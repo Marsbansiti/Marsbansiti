@@ -36,14 +36,14 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/stats-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-<img src="./profile/cards/stats-light.svg" width="49%" alt="Last 365 days · 131 commits, 0 PRs, 0 issues. 1 star on 21 public repositories.">
+<img src="./profile/cards/stats-light.svg" width="49%" alt="Last 365 days · 131 commits, 0 PRs, 0 issues. 1 star on 22 public repositories.">
 </picture>
 <picture>
 <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg#still">
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/languages-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
-<img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by bytes · HTML 98.9%, TypeScript 0.56%, Python 0.47%, JavaScript 0.05%, CSS 0.02%, Other &lt;0.01%">
+<img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by bytes · HTML 98.87%, TypeScript 0.56%, Python 0.47%, JavaScript 0.07%, CSS 0.02%, Other &lt;0.01%">
 </picture>
 </p>
 
@@ -53,7 +53,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-<img src="./profile/cards/streak-light.svg" width="100%" alt="152 contributions, Dec 21, 2025 – Dec 20, 2026. Current streak: 0 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
+<img src="./profile/cards/streak-light.svg" width="100%" alt="153 contributions, Dec 22, 2025 – Dec 21, 2026. Current streak: 1 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
 </picture>
 </p>
 
