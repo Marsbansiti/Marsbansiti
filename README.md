@@ -16,7 +16,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/about-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-<img src="./profile/cards/about-light.svg" width="100%" alt="About · yesterday — build my profile from animated SVGs. this week — study Vietnamese grammar and vocabulary. last month — ship a bilingual job board for Vietnam. Jan 2025 — join GitHub as @Marsbansiti">
+<img src="./profile/cards/about-light.svg" width="100%" alt="About · this week — build my profile from animated SVGs. this week — study Vietnamese grammar and vocabulary. last month — ship a bilingual job board for Vietnam. Jan 2025 — join GitHub as @Marsbansiti">
 </picture>
 </p>
 
@@ -53,7 +53,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-<img src="./profile/cards/streak-light.svg" width="100%" alt="153 contributions, Dec 23, 2025 – Dec 22, 2026. Current streak: 1 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
+<img src="./profile/cards/streak-light.svg" width="100%" alt="153 contributions, Dec 24, 2025 – Dec 23, 2026. Current streak: 0 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
 </picture>
 </p>
 
