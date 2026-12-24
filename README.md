@@ -53,7 +53,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-<img src="./profile/cards/streak-light.svg" width="100%" alt="153 contributions, Dec 24, 2025 – Dec 23, 2026. Current streak: 0 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
+<img src="./profile/cards/streak-light.svg" width="100%" alt="153 contributions, Dec 25, 2025 – Dec 24, 2026. Current streak: 0 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
 </picture>
 </p>
 
