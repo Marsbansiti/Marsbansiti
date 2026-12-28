@@ -16,7 +16,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/about-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-<img src="./profile/cards/about-light.svg" width="100%" alt="About · this week — build my profile from animated SVGs. Dec 2026 — study Vietnamese grammar and vocabulary. last month — ship a bilingual job board for Vietnam. Jan 2025 — join GitHub as @Marsbansiti">
+<img src="./profile/cards/about-light.svg" width="100%" alt="About · Dec 2026 — build my profile from animated SVGs. Dec 2026 — study Vietnamese grammar and vocabulary. last month — ship a bilingual job board for Vietnam. Jan 2025 — join GitHub as @Marsbansiti">
 </picture>
 </p>
 
@@ -36,7 +36,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/stats-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/stats-light.svg">
-<img src="./profile/cards/stats-light.svg" width="49%" alt="Last 365 days · 205 commits, 0 PRs, 0 issues. 1 star on 25 public repositories.">
+<img src="./profile/cards/stats-light.svg" width="49%" alt="Last 365 days · 207 commits, 0 PRs, 0 issues. 0 stars on 25 public repositories.">
 </picture>
 <picture>
 <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg#still">
@@ -53,7 +53,7 @@
 <source media="(prefers-reduced-motion: reduce)" srcset="./profile/cards/streak-light.svg#still">
 <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
 <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
-<img src="./profile/cards/streak-light.svg" width="100%" alt="230 contributions, Dec 28, 2025 – Dec 27, 2026. Current streak: 1 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
+<img src="./profile/cards/streak-light.svg" width="100%" alt="232 contributions, Dec 29, 2025 – Dec 28, 2026. Current streak: 1 days. Longest streak: 5 days, Nov 8 – Nov 12, 2026.">
 </picture>
 </p>
 
